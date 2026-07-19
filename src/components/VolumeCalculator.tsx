@@ -223,7 +223,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={parallelepipedo.lunghezza}
-                  onFocus={() => setActiveField('lunghezza')}
+                  onFocus={(e) => {
+                    setActiveField('lunghezza');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setParallelepipedo({ ...parallelepipedo, lunghezza: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -239,7 +242,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={parallelepipedo.larghezza}
-                  onFocus={() => setActiveField('larghezza')}
+                  onFocus={(e) => {
+                    setActiveField('larghezza');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setParallelepipedo({ ...parallelepipedo, larghezza: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -255,7 +261,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={parallelepipedo.altezza}
-                  onFocus={() => setActiveField('altezza')}
+                  onFocus={(e) => {
+                    setActiveField('altezza');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setParallelepipedo({ ...parallelepipedo, altezza: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -275,7 +284,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={cilindro.diametroEsterno}
-                  onFocus={() => setActiveField('diametroEsterno')}
+                  onFocus={(e) => {
+                    setActiveField('diametroEsterno');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setCilindro({ ...cilindro, diametroEsterno: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -291,7 +303,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={cilindro.diametroInterno}
-                  onFocus={() => setActiveField('diametroInterno')}
+                  onFocus={(e) => {
+                    setActiveField('diametroInterno');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setCilindro({ ...cilindro, diametroInterno: Math.max(0, Math.min(cilindro.diametroEsterno - 0.1, parseFloat(e.target.value) || 0)) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -307,7 +322,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={cilindro.altezza}
-                  onFocus={() => setActiveField('altezza')}
+                  onFocus={(e) => {
+                    setActiveField('altezza');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setCilindro({ ...cilindro, altezza: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -328,7 +346,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                     min="1"
                     step="any"
                     value={scale.alzata}
-                    onFocus={() => setActiveField('alzata')}
+                    onFocus={(e) => {
+                      setActiveField('alzata');
+                      e.target.select();
+                    }}
                     onBlur={() => setActiveField(null)}
                     onChange={(e) => setScale({ ...scale, alzata: Math.max(0.1, parseFloat(e.target.value) || 0) })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -344,7 +365,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                     min="1"
                     step="any"
                     value={scale.pedata}
-                    onFocus={() => setActiveField('pedata')}
+                    onFocus={(e) => {
+                      setActiveField('pedata');
+                      e.target.select();
+                    }}
                     onBlur={() => setActiveField(null)}
                     onChange={(e) => setScale({ ...scale, pedata: Math.max(0.1, parseFloat(e.target.value) || 0) })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -360,7 +384,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                     min="0"
                     step="any"
                     value={scale.spessoreBase}
-                    onFocus={() => setActiveField('spessoreBase')}
+                    onFocus={(e) => {
+                      setActiveField('spessoreBase');
+                      e.target.select();
+                    }}
                     onBlur={() => setActiveField(null)}
                     onChange={(e) => setScale({ ...scale, spessoreBase: Math.max(0, parseFloat(e.target.value) || 0) })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -378,7 +405,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                     min="1"
                     step="any"
                     value={scale.larghezzaRampa}
-                    onFocus={() => setActiveField('larghezzaRampa')}
+                    onFocus={(e) => {
+                      setActiveField('larghezzaRampa');
+                      e.target.select();
+                    }}
                     onBlur={() => setActiveField(null)}
                     onChange={(e) => setScale({ ...scale, larghezzaRampa: Math.max(1, parseFloat(e.target.value) || 0) })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -394,7 +424,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                     min="1"
                     step="1"
                     value={scale.numeroGradini}
-                    onFocus={() => setActiveField('numeroGradini')}
+                    onFocus={(e) => {
+                      setActiveField('numeroGradini');
+                      e.target.select();
+                    }}
                     onBlur={() => setActiveField(null)}
                     onChange={(e) => setScale({ ...scale, numeroGradini: Math.max(1, parseInt(e.target.value, 10) || 0) })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -415,7 +448,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={prismaTriangolare.baseTriangolo}
-                  onFocus={() => setActiveField('baseTriangolo')}
+                  onFocus={(e) => {
+                    setActiveField('baseTriangolo');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setPrismaTriangolare({ ...prismaTriangolare, baseTriangolo: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -431,7 +467,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={prismaTriangolare.altezzaTriangolo}
-                  onFocus={() => setActiveField('altezzaTriangolo')}
+                  onFocus={(e) => {
+                    setActiveField('altezzaTriangolo');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setPrismaTriangolare({ ...prismaTriangolare, altezzaTriangolo: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -447,7 +486,10 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
                   min="0"
                   step="any"
                   value={prismaTriangolare.lunghezzaPrisma}
-                  onFocus={() => setActiveField('lunghezzaPrisma')}
+                  onFocus={(e) => {
+                    setActiveField('lunghezzaPrisma');
+                    e.target.select();
+                  }}
                   onBlur={() => setActiveField(null)}
                   onChange={(e) => setPrismaTriangolare({ ...prismaTriangolare, lunghezzaPrisma: Math.max(0, parseFloat(e.target.value) || 0) })}
                   className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2.5 text-slate-800 font-mono focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
@@ -466,6 +508,7 @@ export default function VolumeCalculator({ onSaveCalculation }: VolumeCalculator
             type="text"
             value={notes}
             onChange={(e) => setNotes(e.target.value)}
+            onFocus={(e) => e.target.select()}
             placeholder="es. Calcestruzzo per pilastro d'ingresso, scavo cortile, ecc..."
             className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 focus:outline-hidden transition-all text-sm"
           />
