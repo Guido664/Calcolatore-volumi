@@ -1,0 +1,6 @@
+{
+  "name": "Calcolatore di Volumi",
+  "description": "Calcolatore professionale per volumi di parallelepipedi, cilindri e scale con storico dei calcoli ed esportazione in formato PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
